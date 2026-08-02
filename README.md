@@ -1,1 +1,0 @@
-A repository of Java programs covering Core Java fundamentals, logical coding, and programming practice.
